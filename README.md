@@ -196,7 +196,7 @@
 
 ## 🛠️ Tools & Libraries
 
-*Coming soon*
+* [darija-tools](https://github.com/Samielakkad/darija-tools) - Dependency-free Python tools for Moroccan Darija normalization and Arabizi-to-Arabic transliteration.
 
 ## 📚 Learning Resources
 
